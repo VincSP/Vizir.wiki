@@ -4,4 +4,4 @@ To setup dev environnement, we have to follow the instructions here :
 To install nodejs and npm follow the instructions : 
 [Doc d'installation](https://github.com/nodejs/help/wiki/Installation)
 
-Build the project : when you are on this part, they ask you to run multiple command, run the commands in your component_name folder.
+Build the project : when you are on this part, they ask you to run multiple commands, run the commands in your component_name folder.
